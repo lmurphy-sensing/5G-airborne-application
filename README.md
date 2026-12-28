@@ -1,6 +1,5 @@
 # Airborne 5G | A 24-element helical array
 
-[Read the four-page study](paper/report.pdf) · [Run the figures](RunAll.m) · [MATLAB functions](runStudy.m)
 
 
 ## Figure guide
